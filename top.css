@@ -1,0 +1,73 @@
+body{
+	border-style:solid;
+	border-color:red;
+	text-shadow:20pxred;
+	background-color:green;
+	border-width:10px;
+	background-image:url(zxm.jpg);
+	background-position:center;
+	image-height:40px;
+}
+p{
+	text-align:center;
+	text-decoration:underline;
+	text-transform:uppercase;
+	font-size:40px;
+	font-weight:bold;
+	font-family:arial;
+	padding:20px;
+	box-shadow:3px;
+	color:blue;
+}
+h1{
+	border-style:dotted;
+	border-color:blue;
+	margin-left:50px;
+	margin-right:50px;
+	background-color:maroon;
+	color:white;
+	padding:5px;
+	bolder-radius:5px;
+	line-height:1.5;
+}
+h2{
+	border-style:dashed;
+	border-color:black;
+	margin-bottom:20px;
+	margin-left:20px;
+	margin-right:20px;
+	margin-top:20px;
+	background-color:pink;
+	text-transform:capitalize;
+	text-align:center;
+	padding:10px;
+}
+h3{
+	border-style:groove;
+	margin-left:80px;
+	margin-right:80px;
+	background-color:yellow;
+	text-decoration:none;
+	text-align:right;
+	padding:5px;
+	border-right:dotted;
+	color:yellow;
+	margin:80px;
+	text-indent:30px;
+	background:plum;
+}
+.car{
+	background-color:yellow;
+	color:red;
+	border-style:groove;
+	text-transform:lowercase;
+	font-size:20px;
+	margin-left:20px;
+	margin-right:20px;
+	
+}
+#bus{
+	border-style:dashed;
+	text-transform:capitalize;
+	font-size:20px;
+}
